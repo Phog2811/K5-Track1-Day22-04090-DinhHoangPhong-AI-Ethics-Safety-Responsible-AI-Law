@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — iTutorGroup: phần mềm tuyển gia sư tự động loại ứng viên lớn tuổi (EEOC v. iTutorGroup, dàn xếp 2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | iTutorGroup, gồm **3** công ty liên kết (iTutorGroup, Inc.; Shanghai Ping'An Intelligent Education Technology Co., Ltd.; Tutor Group Limited), cung cấp dịch vụ dạy tiếng Anh trực tuyến cho học sinh ở Trung Quốc · **phần mềm nhận đơn ứng tuyển gia sư** (tutor application software) [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ · công ty tuyển gia sư sống ở Mỹ để dạy trực tuyến từ nhà. EEOC (Ủy ban Cơ hội Việc làm Bình đẳng Mỹ) khởi kiện theo luật chống phân biệt tuổi ADEA, vụ EEOC v. iTutorGroup, Inc., et al., Civil Action No. 1:22-cv-02565, sau khi hòa giải trước tố tụng không thành; dàn xếp được công bố ngày 13/09/2023 [1] |
+| 3. AI được dùng để làm gì | Sàng lọc tự động đơn ứng tuyển gia sư: theo cáo buộc của EEOC, phần mềm được lập trình để **tự động từ chối** ứng viên theo tuổi, không có người xét hồ sơ [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra** (theo cáo buộc của EEOC, được giải quyết bằng dàn xếp): phần mềm tự động loại ứng viên nữ từ 55 tuổi và nam từ 60 tuổi; hơn 200 ứng viên đủ điều kiện ở Mỹ bị loại vì tuổi. iTutorGroup trả $365.000 và chịu các biện pháp phi tài chính: đào tạo người tuyển dụng, chính sách chống phân biệt mới, lệnh cấm tuyển dụng phân biệt theo tuổi, giới và cấm hỏi ngày sinh ứng viên [1] |
+| 5. Số liệu có nguồn | **$365.000**: tiền dàn xếp, chia cho các ứng viên bị tự động loại vì tuổi [1] <br> **55 tuổi trở lên** (nữ) và **60 tuổi trở lên** (nam): ngưỡng tuổi phần mềm tự động từ chối [1] <br> **Hơn 200** ứng viên đủ điều kiện ở Mỹ bị loại vì tuổi [1] <br> **Ít nhất 5 năm**: thời gian EEOC giám sát việc tuân thủ, lâu hơn nếu công ty tuyển lại gia sư ở Mỹ [1] <br> **13/09/2023**: ngày EEOC công bố dàn xếp [1] |
+| 6. Nguồn | [1] "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit" · U.S. Equal Employment Opportunity Commission (EEOC), thông cáo báo chí · 13/09/2023 · https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit <br> Bản bulletin cùng nội dung do EEOC gửi qua GovDelivery: https://content.govdelivery.com/accounts/USEEOC/bulletins/370170c |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1]): EEOC cáo buộc phần mềm được lập trình để tự động loại nữ từ 55 tuổi và nam từ 60 tuổi; hơn 200 ứng viên bị loại vì tuổi; iTutorGroup trả $365.000; EEOC giám sát ít nhất 5 năm; nếu quay lại tuyển ở Mỹ, công ty phải liên hệ và phỏng vấn những ứng viên bị cho là đã bị loại vì tuổi. <br> **Nhận định của tôi:** đây là lỗi **do con người cài vào**, không phải do mô hình "tự học" sai: ngưỡng tuổi được đặt thẳng trong quy tắc lọc. Vì phần mềm loại tự động, không có người nào đọc hồ sơ để nhận ra quy tắc này trái luật, nên lỗi được lặp lại với hơn 200 người. Bài học cho sản phẩm: guardrail cần chặn **dữ liệu đầu vào bị cấm** (ngày sinh) chứ không chỉ kiểm output; chính lệnh cấm hỏi ngày sinh trong dàn xếp cho thấy điều đó. <br> **Chưa có bằng chứng:** nguồn gọi đây là **"alleged conduct"** (hành vi bị cáo buộc) và không nói công ty thừa nhận vi phạm; nguồn **không nói phần mềm có dùng machine learning** hay chỉ là quy tắc lập trình cố định (theo mô tả "programmed ... to automatically reject" thì nhiều khả năng là quy tắc); nguồn không nêu khoảng thời gian xảy ra việc loại ứng viên, cũng không nêu số ứng viên đã nộp đơn tổng cộng. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Lúc ứng viên gia sư nhập thông tin (gồm ngày sinh) vào phần mềm ứng tuyển: phần mềm so tuổi với ngưỡng 55 (nữ) và 60 (nam) rồi **tự động từ chối**, trước khi bất kỳ người tuyển dụng nào xem hồ sơ [1] |
+| 2. Stakeholder bị ảnh hưởng | **Ứng viên gia sư lớn tuổi ở Mỹ** (hơn 200 người bị loại [1]); **học sinh ở Trung Quốc** (không phải người dùng phần mềm tuyển dụng) mất cơ hội học với gia sư giàu kinh nghiệm [1]; **iTutorGroup**; **nhân viên tuyển dụng** của iTutorGroup, những người phải được đào tạo lại theo dàn xếp [1] |
+| 3. Failure mode | **Thiên lệch (bias / fairness)**, có căn cứ: phần mềm loại ứng viên theo ngưỡng tuổi khác nhau cho nữ (55) và nam (60) [1], tức lệch cả theo tuổi lẫn giới. Lưu ý: đây là thiên lệch **được lập trình có chủ đích** (theo cáo buộc), không phải thiên lệch do dữ liệu huấn luyện. |
+| 4. Layer bắt đầu lỗi | Nguồn xác nhận lỗi nằm ở **quy tắc công ty lập trình vào phần mềm** [1], không phải ở mô hình học sai, nên tôi **không** ghi lớp Model. Trong 4 lớp của system map, **giả thuyết** gần nhất: **Safety system**, vì không có bước nào chặn việc dùng tuổi, giới làm tiêu chí loại, và không có bước chuyển hồ sơ bị loại cho người xem lại. Căn cứ cho giả thuyết: biện pháp khắc phục trong dàn xếp là cấm hỏi ngày sinh ứng viên và đào tạo người tuyển dụng [1], tức đóng lại đúng chỗ thiếu kiểm soát này. |
+| 5. Harm xảy ra là gì? | **Ứng viên lớn tuổi:** **đã xảy ra** (theo cáo buộc, đã dàn xếp): hơn 200 người đủ điều kiện bị loại vì tuổi, mất cơ hội việc làm "during a difficult time for job seekers" [1]. **Học sinh:** **đã xảy ra** theo nhận định của EEOC: mất cơ hội học với gia sư có trình độ và kinh nghiệm [1]. **iTutorGroup:** **đã xảy ra**: trả $365.000 và chịu giám sát ít nhất 5 năm [1]. **Nhân viên tuyển dụng:** **đã xảy ra**: phải tham gia đào tạo bắt buộc và liên tục nếu công ty tuyển lại ở Mỹ [1]. |
+| 6. Harm lens | **Opportunity loss** (mất cơ hội việc làm) · **Dignity loss** (bị loại chỉ vì tuổi) · Financial loss (với iTutorGroup) |
+| 7. Severity | **Cao**: EEOC mô tả "Hundreds of applicants lost out on employment during a difficult time for job seekers" [1]. Hậu quả là mất việc làm thật (đã xảy ra theo cáo buộc), không chỉ là nguy cơ. |
+| 8. Scale | **Hơn 200** ứng viên đủ điều kiện ở Mỹ bị loại vì tuổi [1] |
+| 9. Probability | Với ứng viên nữ từ 55 tuổi và nam từ 60 tuổi, khả năng bị loại là **gần như chắc chắn**, vì theo [1] phần mềm được lập trình để "automatically reject" mọi ứng viên trong nhóm này. Với ứng viên ngoài nhóm tuổi đó: chưa đủ dữ liệu. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity: dẫn câu "Hundreds of applicants lost out on employment" trong [1]. Scale: con số "more than 200 qualified applicants" trong [1]. Probability: suy ra trực tiếp từ câu "programmed ... to automatically reject female applicants aged 55 or older and male applicants aged 60 or older" trong [1], vì đây là quy tắc cứng chứ không phải xác suất thống kê. Frequency: [1] không cho biết khoảng thời gian phần mềm chạy với quy tắc này, nên không tính được bao nhiêu người bị loại mỗi tháng hay mỗi năm. |

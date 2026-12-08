@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Workday: vụ kiện tập thể về công cụ AI sàng lọc ứng viên bị cáo buộc phân biệt tuổi (Mobley v. Workday)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Workday Inc. · các công cụ AI sàng lọc ứng viên trên nền tảng tuyển dụng của Workday, được nhiều công ty khách hàng dùng để nhận và xử lý hồ sơ [1] |
+| 2. Thời gian, địa điểm / bối cảnh | Mỹ · Tòa án Liên bang Quận Bắc California (Judge Rita Lin). Nguyên đơn Derek Mobley, trên 40 tuổi, khởi kiện Workday; tòa ban đầu bác đơn nhưng cho sửa đơn, rồi bác đề nghị bác đơn của Workday với đơn đã sửa; ngày 16/05/2025 tòa chấp thuận sơ bộ cho kiện tập thể toàn quốc theo luật chống phân biệt tuổi tác ADEA [1]. Bối cảnh: ứng viên nộp đơn vào các công ty dùng nền tảng Workday. |
+| 3. AI được dùng để làm gì | Theo cáo buộc, các công cụ AI được thiết kế để **chấm điểm, phân loại, xếp hạng hoặc sàng lọc ứng viên** ("score, sort, rank or screen applicants") trước khi nhà tuyển dụng ra quyết định [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** một vụ kiện tập thể toàn quốc được tòa cho tiến hành (bước sơ bộ). **Nội dung cáo buộc (chưa được tòa kết luận):** công cụ AI của Workday gây bất lợi một cách hệ thống cho ứng viên lớn tuổi. Tòa xác định câu hỏi chính, tức AI của Workday có ảnh hưởng không cân xứng tới ứng viên trên 40 tuổi hay không, có thể giải quyết chung cho cả nhóm. Workday cho rằng vụ kiện không có cơ sở và quyết định chỉ là sơ bộ [1]. |
+| 5. Số liệu có nguồn | **Hơn 100** đơn ứng tuyển Mobley đã nộp vào các công ty dùng nền tảng Workday, lần nào cũng bị từ chối [1] <br> **40 tuổi trở lên**: nhóm ứng viên được đại diện trong vụ kiện tập thể [1] <br> **4** nguyên đơn khác cùng Mobley đại diện cho nhóm này [1] <br> **Từ 24/09/2020**: mốc thời gian của nhóm, tức ứng viên bị từ chối khuyến nghị việc làm qua nền tảng Workday kể từ ngày đó [1] <br> **16/05/2025**: ngày tòa chấp thuận sơ bộ cho kiện tập thể [1] |
+| 6. Nguồn | [1] "Federal Court Allows Collective Action Lawsuit Over Alleged AI Hiring Bias" · Holland & Knight LLP (Jennifer Lada, Bryan Neal, D'Andre Chapman, Laura Askinazi) · 27/05/2025 · https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo [1]): vụ kiện có thật; tòa đã cho kiện tập thể sơ bộ ngày 16/05/2025 theo lý thuyết tác động bất cân xứng (disparate impact) của ADEA; nhóm gồm ứng viên từ 40 tuổi trở lên từ 24/09/2020; Mobley nộp hơn 100 đơn qua nền tảng Workday và đều bị từ chối; Workday phủ nhận. <br> **Nhận định của tôi:** điểm khác của case này so với lỗi ở một công ty là **công cụ dùng chung**: nếu một mô hình sàng lọc lệch, cùng một người có thể bị loại lặp lại ở nhiều công ty khác nhau, và mỗi công ty riêng lẻ khó thấy pattern đó. Việc tòa cho kiện cả nhà cung cấp (không chỉ nhà tuyển dụng) cho thấy trách nhiệm có thể nằm ở bên bán công cụ AI. Đây là suy luận của tôi, không phải kết luận của tòa. <br> **Chưa có bằng chứng:** tòa **chưa kết luận** công cụ AI thật sự phân biệt tuổi; chưa rõ hơn 100 lần bị từ chối là do AI hay do người tuyển dụng; nguồn không công bố mô hình hoạt động thế nào, có dùng machine learning hay quy tắc, và dùng những đặc trưng nào; không có số liệu về tỷ lệ ứng viên trên 40 tuổi bị loại so với nhóm trẻ hơn. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngay sau khi ứng viên bấm nộp đơn trên nền tảng Workday của một công ty: công cụ AI chấm điểm, xếp hạng hoặc sàng lọc hồ sơ **trước khi** người tuyển dụng nhìn thấy, và hồ sơ không được khuyến nghị đi tiếp [1] |
+| 2. Stakeholder bị ảnh hưởng | **Ứng viên từ 40 tuổi trở lên** (không phải người dùng Workday, chỉ nộp đơn qua đó), gồm Mobley và 4 nguyên đơn khác [1]; **các công ty khách hàng của Workday** (nhà tuyển dụng); **recruiter** của các công ty đó, người nhận danh sách đã lọc; **Workday** (nhà cung cấp, bị đơn); **ứng viên nói chung**, những người không biết hồ sơ của mình do AI xử lý |
+| 3. Failure mode | **Thiên lệch (bias / fairness)**, ở dạng **cáo buộc**: nguyên đơn cho rằng công cụ AI "unfairly penalize older candidates", và tòa coi yêu cầu này đủ hợp lý (plausible) để xét theo disparate impact [1]. Tôi không ghi thêm kiểu lỗi khác (như over reliance) vì nguồn không mô tả recruiter đã dùng kết quả AI thế nào. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Model** (dữ liệu huấn luyện hoặc đặc trưng dùng để chấm điểm, như số năm kinh nghiệm hay năm tốt nghiệp, có thể là proxy cho tuổi), vì nguồn mô tả công cụ "score, sort, rank or screen" ứng viên một cách tự động [1]. Giả thuyết phụ: **giao diện / quy trình (UX)**, nếu hồ sơ không được khuyến nghị thì không ai xem lại; nguồn không nói điều này. |
+| 5. Harm xảy ra là gì? | **Ứng viên từ 40 tuổi:** mất cơ hội được phỏng vấn và có việc. Mức độ: **cáo buộc, chưa được chứng minh**. **Mobley:** **đã xảy ra** việc bị từ chối hơn 100 lần [1]; việc nguyên nhân là AI thì vẫn là cáo buộc. **Nhà tuyển dụng:** **nguy cơ** bỏ lỡ ứng viên phù hợp và bị kéo vào trách nhiệm pháp lý. **Recruiter:** **nguy cơ** ra quyết định dựa trên danh sách đã lệch mà không biết. **Workday:** **đã xảy ra**: phải đối mặt với vụ kiện tập thể toàn quốc [1]; **nguy cơ** mất uy tín và bồi thường. |
+| 6. Harm lens | **Opportunity loss** (mất cơ hội việc làm) · **Dignity loss** (bị từ chối hàng loạt mà không được giải thích) |
+| 7. Severity | **Cao**: nguồn mô tả cáo buộc rằng công cụ AI "unfairly penalize older candidates" và đã khiến Mobley bị từ chối ở "more than 100 applications" [1], tức chạm trực tiếp tới cơ hội việc làm. Mức này dựa trên cáo buộc, chưa có phán quyết. |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá. Nguồn chỉ cho **phạm vi pháp lý** của nhóm: mọi ứng viên từ 40 tuổi trở lên bị từ chối khuyến nghị qua nền tảng Workday kể từ 24/09/2020, trên toàn nước Mỹ [1]; nguồn không cho số người. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity: nguồn [1] mô tả hậu quả trên cơ hội việc làm (hơn 100 lần bị từ chối), nhưng vẫn là cáo buộc. Scale: [1] chỉ mô tả định nghĩa nhóm (từ 40 tuổi, từ 24/09/2020, toàn quốc), không có số người bị ảnh hưởng. Probability: thiếu tỷ lệ bị loại của ứng viên từ 40 tuổi so với nhóm trẻ hơn; tòa chưa xét bằng chứng thống kê. Frequency: con số "hơn 100" là của một người và nguồn không nêu khoảng thời gian, nên không suy ra được tần suất của hệ thống. |
